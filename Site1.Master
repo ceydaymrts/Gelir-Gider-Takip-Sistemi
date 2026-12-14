@@ -1,0 +1,37 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="GelirGiderTakipSstemii.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <h1>GELİR GİDER TAKİP SİSTEMİ  
+                <br />
+            <asp:Menu ID="Menu1" runat="server" BackColor="#000066" Font-Bold="True" Font-Size="13pt" ForeColor="White" OnMenuItemClick="Menu1_MenuItemClick" Orientation="Horizontal" StaticSubMenuIndent="16px">
+                <Items>
+                    <asp:MenuItem NavigateUrl="~/GenelDurum.aspx" Text="ANA SAYFA" Value="Yeni Öğe"></asp:MenuItem>
+                    <asp:MenuItem NavigateUrl="~/GelirEkle.aspx" Text="GELİR EKLE" Value="GELİR EKLE"></asp:MenuItem>
+                    <asp:MenuItem NavigateUrl="~/GiderEkle.aspx" Text="GİDER EKLE" Value="GİDER EKLE"></asp:MenuItem>
+                    <asp:MenuItem NavigateUrl="~/IslemGecmisi.aspx" Text="İŞLEM GEÇMİŞİ" Value="İŞLEM GEÇMİŞİ"></asp:MenuItem>
+                    <asp:MenuItem NavigateUrl="~/Raporlar.aspx" Text="RAPORLAR" Value="RAPORLAR"></asp:MenuItem>
+                </Items>
+                <StaticSelectedStyle BackColor="Blue" BorderColor="White" />
+            </asp:Menu>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        <p>&nbsp;</p>
+        <p>&nbsp;</p>
+        <p>&nbsp;</p>
+        <p>&nbsp;</p>
+        <p>&nbsp;</p>
+        </div>
+    </form>
+</body>
+</html>
